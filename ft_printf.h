@@ -6,13 +6,15 @@
 /*   By: dsoto-ga <dsoto-ga@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/17 15:08:05 by dsoto-ga          #+#    #+#             */
-/*   Updated: 2026/06/17 15:18:56 by dsoto-ga         ###   ########.fr       */
+/*   Updated: 2026/06/17 17:34:18 by dsoto-ga         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef FT_PRINTF_H
 # define FT_PRINTF_H
 
-int	ft_printf(const char *str, ...);
+# include <stdarg.h>
+
+int	ft_printf(const char *format, ...);
 
 #endif
