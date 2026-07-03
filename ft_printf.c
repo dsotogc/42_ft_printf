@@ -6,12 +6,11 @@
 /*   By: dsoto-ga <dsoto-ga@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/17 15:07:24 by dsoto-ga          #+#    #+#             */
-/*   Updated: 2026/06/17 17:57:00 by dsoto-ga         ###   ########.fr       */
+/*   Updated: 2026/07/02 19:03:53 by dsoto-ga         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
-#include "utils.h"
 
 int	ft_printf(char const *format, ...)
 {
@@ -28,11 +27,15 @@ int	ft_printf(char const *format, ...)
 	{
 		if (format[i] == '%')
 		{
-			
+			if (!format[i + 1] || (format[i + 1] == ' ' && !format[i + 2]))
+				return (-1);
+			return_value += ft_eval_type(format[i + 1], args);
+			i++;
 		}
 		else
-			return_value += ft_putchar();
-			
+			return_value += ft_putchar(format[i]);
+		i++;
 	}
 	va_end(args);
+	return (return_value);
 }
