@@ -6,7 +6,7 @@
 /*   By: dsoto-ga <dsoto-ga@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/01 18:35:51 by dsoto-ga          #+#    #+#             */
-/*   Updated: 2026/07/02 19:19:20 by dsoto-ga         ###   ########.fr       */
+/*   Updated: 2026/07/09 16:33:31 by dsoto-ga         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,7 +31,7 @@ int	ft_eval_type(char type, va_list args)
 	else if (type == 'u')
 		return (ft_putnbr_unsigned(va_arg(args, unsigned int)));
 	else if (type == 'x' || type == 'X')
-		return (ft_putnbr_hex(va_arg(args, int), type));
+		return (ft_putnbr_hex(va_arg(args, unsigned int), type));
 	else if (type == '%')
 		return (ft_putchar('%'));
 	else

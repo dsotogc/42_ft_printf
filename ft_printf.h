@@ -6,7 +6,7 @@
 /*   By: dsoto-ga <dsoto-ga@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/17 15:08:05 by dsoto-ga          #+#    #+#             */
-/*   Updated: 2026/07/02 19:39:41 by dsoto-ga         ###   ########.fr       */
+/*   Updated: 2026/07/09 14:33:36 by dsoto-ga         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,6 +23,6 @@ int	ft_putstr(const char *str);
 int	ft_putptr(const void *ptr);
 int	ft_putnbr(int n);
 int	ft_putnbr_unsigned(unsigned int n);
-int	ft_putnbr_hex(int n, char type);
+int	ft_putnbr_hex(unsigned long n, char type);
 
 #endif

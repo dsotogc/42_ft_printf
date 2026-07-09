@@ -6,7 +6,7 @@
 /*   By: dsoto-ga <dsoto-ga@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/02 19:12:41 by dsoto-ga          #+#    #+#             */
-/*   Updated: 2026/07/03 17:35:46 by dsoto-ga         ###   ########.fr       */
+/*   Updated: 2026/07/09 14:36:21 by dsoto-ga         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,8 +32,8 @@ int	ft_putptr(const void *ptr)
 	if (!ptr)
 		return (ft_putstr("(nil)"));
 	len += ft_putstr("0x");
-	len += ft_putnbr_hex((unsigned long)ptr, 'x');
-	return (len);	
+	len += ft_putnbr_hex((unsigned long) ptr, 'x');
+	return (len);
 }
 
 int	ft_putnbr(int n)
@@ -67,20 +67,18 @@ int	ft_putnbr_unsigned(unsigned int n)
 	return (len);
 }
 
-int	ft_putnbr_hex(int n, char type)
+int	ft_putnbr_hex(unsigned long n, char type)
 {
 	char			*base;
 	int				len;
-	unsigned int	num;
 
 	len = 0;
-	num = n;
 	if (type == 'x')
 		base = "0123456789abcdef";
 	else
 		base = "0123456789ABCDEF";
-	if (num >= 16)
-		len += ft_putnbr_hex(num / 16, type);
-	len += ft_putchar(base[num % 16]);	
+	if (n >= 16)
+		len += ft_putnbr_hex(n / 16, type);
+	len += ft_putchar(base[n % 16]);
 	return (len);
 }
