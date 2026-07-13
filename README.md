@@ -118,6 +118,15 @@ int main(void)
 
 # Resources
 
+- [42 Norm](https://github.com/42School/norminette) – the coding standard enforced at 42
+- [IBM stdarg docs](https://www.ibm.com/docs/es/i/7.5.0?topic=lf-va-arg-va-copy-va-end-va-start-handle-variable-argument-list) – IBM information about va_list, va_start... macros
+- [Youtube Video](https://www.youtube.com/watch?v=Hb2m7htiKWM) – a short video that explains how printf works by nikito
+- [stdarg Manual Page](https://man7.org/linux/man-pages/man3/stdarg.3.html) – stdarg official man page
+
+<br>
+
+**Peer help:** Thanks to fellow 42 students for questions, reviews, and feedback during development.
+
 ## Artificial Intelligence usage
 
 AI was used exclusively to assist in writting this README. No AI-generated code was used in the implementation
